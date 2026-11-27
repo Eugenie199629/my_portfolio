@@ -22,7 +22,7 @@ html {
 }
 
 body {
-    overflow-y: hidden;
+    overflow-y: auto;
     margin: 0;
     display: grid;
     grid-template-columns: 26% 74%;
